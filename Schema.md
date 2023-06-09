@@ -6,7 +6,7 @@
 | `id`              | bigint    | not null, primary key     |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    |                           |
-| `pronunciation    | string    |                           |
+| `pronunciation`   | string    |                           |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
