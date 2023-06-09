@@ -1,6 +1,6 @@
 #  Feature List
 
-Description
+Slaque is a Slack clone. This messaging application allows users to join workspaces, join channels, and write messages in channels, or through direct messages.
 
 ### 1. Hosting (06/16/2023)
 
