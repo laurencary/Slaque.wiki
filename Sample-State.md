@@ -131,7 +131,7 @@
                 id: 2,
                 name: "Bay Area Ultimate",
                 owner: true
-            }
+            },
             otherWorkspaces: [1]
         }
     }
