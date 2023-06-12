@@ -12,15 +12,15 @@
                 id: 2,
                 firstName: "Austin",
                 lastName: "Cary",
-                email: "acary@gmail.com"
+                email: "acary@gmail.com",
                 pronunciation: "aa-stn"
             },
             4: {
                 id: 4,
                 firstName: "Devon",
                 lastName: "Armstrong",
-                email: "darmstrong@gmail.com"
-                pronunciation: "mee-sha"
+                email: "darmstrong@gmail.com",
+                pronunciation: "d-EH-v-ih-n"
             }
         },
 
