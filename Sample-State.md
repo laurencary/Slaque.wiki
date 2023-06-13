@@ -1,25 +1,23 @@
 ```js 
 {
     entities: {
-        users: {
+        workspace_users: {
             1: {
                 id: 1,
-                firstName: "Lauren",
-                lastName: "Cary",
-                email: "lcary@gmail.com"
+                userId: 1,
+                fullName: "Lauren Cary",
+                displayName: "LC",
+                title: "FAB Captain"
             },
-            2: {
-                id: 2,
-                firstName: "Austin",
-                lastName: "Cary",
-                email: "acary@gmail.com",
-                pronunciation: "aa-stn"
+            3: {
+                id: 3,
+                userId: 2,
+                fullName: "Austin Cary",
             },
-            4: {
-                id: 4,
-                firstName: "Devon",
-                lastName: "Armstrong",
-                email: "darmstrong@gmail.com",
+            5: {
+                id: 5,
+                userId: 4,
+                fullName: "Devon Armstrong",
                 pronunciation: "d-EH-v-ih-n"
             }
         },
@@ -65,11 +63,11 @@
         directMessages: {
             1: {
                 id: 1,
-                users: [1, 2]
+                workspaceUsers: [1, 2]
             },
             2: {
                 id: 2,
-                users: [1, 4]
+                workspaceUsers: [1, 4]
             }
         },
 
@@ -127,6 +125,7 @@
 
         session: {
             currentUserId: 1,
+            currentWorkspaceUserId: 1,
             currentWorkspace: {
                 id: 2,
                 name: "Bay Area Ultimate",
