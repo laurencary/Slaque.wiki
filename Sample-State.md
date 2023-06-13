@@ -113,26 +113,25 @@
                 createdAt: "2023-05-15 13:33:06 -0800"
             }
         },
+    },
+    ui: {
+        loading: true/false,
+        modal: true/false
+    },
 
-        ui: {
-            loading: true/false,
-            modal: true/false
+    errors: {
+        login: ["Invalid credentials. Please try again."]
+    },
+
+    session: {
+        currentUserId: 1,
+        currentWorkspaceUserId: 1,
+        currentWorkspace: {
+            id: 2,
+            name: "Bay Area Ultimate",
+            owner: true
         },
-
-        errors: {
-            login: ["Invalid credentials. Please try again."]
-        },
-
-        session: {
-            currentUserId: 1,
-            currentWorkspaceUserId: 1,
-            currentWorkspace: {
-                id: 2,
-                name: "Bay Area Ultimate",
-                owner: true
-            },
-            otherWorkspaces: [1]
-        }
+        otherWorkspaces: [1]
     }
 }
 ```
