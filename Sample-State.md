@@ -1,7 +1,26 @@
 ```js 
 {
     entities: {
-        workspace_users: {
+        currentWorkspace: {
+            currentWorkspaceUserId: 1,
+            currentWorkspaceId: 2,
+            otherWorkspaces: [1]
+        },
+
+        workspaces: {
+            1: {
+                id: 1,
+                name: "App Academy",
+                owner: false
+            }, 
+            2: {
+                id: 2,
+                name: "Bay Area Ultimate",
+                owner: true
+            }
+        },
+
+        workspaceUsers: {
             1: {
                 id: 1,
                 userId: 1,
@@ -123,15 +142,6 @@
         login: ["Invalid credentials. Please try again."]
     },
 
-    session: {
-        currentUserId: 1,
-        currentWorkspaceUserId: 1,
-        currentWorkspace: {
-            id: 2,
-            name: "Bay Area Ultimate",
-            owner: true
-        },
-        otherWorkspaces: [1]
-    }
+    session: { currentUserId: 1 }
 }
 ```
