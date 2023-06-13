@@ -4,9 +4,9 @@
     + `NavBar`
 + `/login`
   + `SessionForm`
-+ `/signin#/signin`
++ `/signin`
   + `SigninForm`
-+ `/get-started#/createnew`
++ `/get-started/createnew`
   + `SignupForm`
 + `/client/:clientId`
   + `Welcome`
