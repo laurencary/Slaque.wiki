@@ -2,8 +2,6 @@
 + `/`
   + `HomePage`
     + `NavBar`
-+ `/login`
-  + `SessionForm`
 + `/signin`
   + `SigninForm`
 + `/get-started/createnew`
