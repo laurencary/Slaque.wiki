@@ -2,7 +2,7 @@ Welcome to the Slaque wiki!
 
 This is a clone of Slack, the instant messaging program. Take a look around!
 
-Live website: [Slaque]()
+Live website: [Slaque](https://slaque-app-dddbd857f989.herokuapp.com/)
 
 # Slaque Design Documents
 
